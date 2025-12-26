@@ -1,0 +1,6 @@
+node_modules/
+calls.log
+test-file.txt
+examples/.approvals/
+*.log
+.DS_Store

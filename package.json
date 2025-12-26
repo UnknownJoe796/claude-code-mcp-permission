@@ -1,0 +1,35 @@
+{
+  "name": "claude-code-permission-prompt-tool",
+  "version": "1.0.0",
+  "description": "Documentation and examples for Claude Code's undocumented --permission-prompt-tool flag",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "bash test.sh",
+    "example:deny-writes": "node examples/deny-writes.mjs",
+    "example:path-restrictions": "node examples/path-restrictions.mjs",
+    "example:external-approval": "node examples/external-approval.mjs"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "mcp",
+    "model-context-protocol",
+    "permissions",
+    "anthropic"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/claude-code-permission-prompt-tool"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "zod": "^4.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
